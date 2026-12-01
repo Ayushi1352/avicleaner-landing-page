@@ -22,7 +22,7 @@ export const HeadingText = ({ titleTop, titleAccent, titleBottom, light = false 
 );
 
 /** Same size and weight for every section title */
-export const headingClass = "text-balance font-display text-[1.875rem] font-semibold leading-[1.12] tracking-[-0.02em] sm:text-[2.375rem] lg:text-[2.75rem]";
+const headingClass = "text-balance font-display text-[1.875rem] font-semibold leading-[1.12] tracking-[-0.02em] sm:text-[2.375rem] lg:text-[2.75rem]";
 
 type SectionHeadingProps = {
   label: string;
