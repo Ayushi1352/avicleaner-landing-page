@@ -1,8 +1,8 @@
 import type { IconType } from "react-icons";
 import { BsBuildingsFill } from "react-icons/bs";
-import { FaFacebookF, FaGem, FaInstagram, FaLeaf, FaLinkedinIn, FaQuoteLeft, FaRegCircle, FaStar, FaThumbsUp, FaYoutube } from "react-icons/fa";
+import { FaFacebookF, FaInstagram, FaLinkedinIn, FaQuoteLeft, FaRegCircle, FaStar, FaYoutube } from "react-icons/fa";
 import { FaXTwitter } from "react-icons/fa6";
-import { HiSparkles, HiUserGroup } from "react-icons/hi";
+import { HiSparkles } from "react-icons/hi";
 import {
   LuArrowRight,
   LuBath,
@@ -25,17 +25,13 @@ import { TbVacuumCleaner } from "react-icons/tb";
 const icons: Record<string, IconType> = {
   BsBuildingsFill,
   FaFacebookF,
-  FaGem,
   FaInstagram,
-  FaLeaf,
   FaLinkedinIn,
   FaQuoteLeft,
   FaStar,
-  FaThumbsUp,
   FaXTwitter,
   FaYoutube,
   HiSparkles,
-  HiUserGroup,
   LuArrowRight,
   LuBath,
   LuCheck,

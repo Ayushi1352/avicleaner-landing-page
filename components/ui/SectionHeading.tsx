@@ -1,4 +1,3 @@
-import type { SplitTitle } from "@/types/templates.types";
 import { Icon } from "@/components/ui/Icon";
 
 /** Small rounded chip above a heading, with a sparkle (mint on light sections, see-through on dark ones) */
@@ -14,7 +13,7 @@ export const SectionLabel = ({ text, light = false, className = "" }: { text: st
 );
 
 /** Title text with its highlighted words (titleAccent) in green (lime on dark sections) */
-export const HeadingText = ({ titleTop, titleAccent, titleBottom, light = false }: SplitTitle & { light?: boolean }) => (
+export const HeadingText = ({ titleTop, titleAccent, titleBottom, light = false }: { titleTop?: string; titleAccent: string; titleBottom?: string; light?: boolean }) => (
   <>
     {titleTop && `${titleTop} `}
     <span className={light ? "text-[var(--color-lime)]" : "text-[var(--color-primary)]"}>{titleAccent}</span>
@@ -25,8 +24,11 @@ export const HeadingText = ({ titleTop, titleAccent, titleBottom, light = false 
 /** Same size and weight for every section title */
 export const headingClass = "text-balance font-display text-[1.875rem] font-semibold leading-[1.12] tracking-[-0.02em] sm:text-[2.375rem] lg:text-[2.75rem]";
 
-type SectionHeadingProps = SplitTitle & {
+type SectionHeadingProps = {
   label: string;
+  titleTop?: string;
+  titleAccent: string;
+  titleBottom?: string;
   description?: string;
   align?: "left" | "center";
   light?: boolean;

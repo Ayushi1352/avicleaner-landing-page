@@ -22,7 +22,7 @@ export const FaqSection = ({ data: faq }: { data?: FaqData }) => {
   return (
     <section id={faq.id} className="scroll-mt-[4.5rem] bg-[var(--color-bg-alt)] py-[var(--section-gap)]">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <SectionHeading align="center" label={faq.label} titleTop={faq.titleTop} titleAccent={faq.titleAccent} titleBottom={faq.titleBottom} description={faq.description} />
+        <SectionHeading align="center" label={faq.label} titleAccent={faq.titleAccent} titleBottom={faq.titleBottom} description={faq.description} />
 
         <div data-reveal className="mx-auto mt-6 grid max-w-3xl gap-2.5 lg:mt-10 lg:gap-3">
           {faq.items.map((item, index) => (

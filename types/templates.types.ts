@@ -51,7 +51,6 @@ export interface FooterData {
   contactTitle: string;
   socialLinks: SocialLink[];
   copyrightText: string;
-  /** the words in the pill at the foot of the page */
   motto: string[];
 }
 
@@ -67,14 +66,6 @@ export interface HeaderData {
   closeMenuLabel: string;
 }
 
-/** A title with its highlighted words (titleAccent) in the brand colour; the plain words before and after are optional */
-export interface SplitTitle {
-  titleTop?: string;
-  titleAccent: string;
-  titleBottom?: string;
-}
-
-/** A short numbered point, e.g. "Eco-Friendly — Safe for You & the Planet" */
 export interface TextPoint {
   id: string;
   title: string;
@@ -86,9 +77,12 @@ export interface StatItem {
   label: string;
 }
 
-export interface HeroData extends SplitTitle {
+export interface HeroData {
   id: string;
   label: string;
+  titleTop: string;
+  titleAccent: string;
+  titleBottom: string;
   description: string;
   buttonText: string;
   buttonUrl: string;
@@ -103,14 +97,16 @@ export interface HeroData extends SplitTitle {
   };
 }
 
-export interface AboutData extends SplitTitle {
+export interface AboutData {
   id: string;
   label: string;
+  titleTop: string;
+  titleAccent: string;
   description: string;
-  image: string;
-  imageAlt: string;
-  secondImage: string;
-  secondImageAlt: string;
+  primaryImage: string;
+  primaryImageAlt: string;
+  secondaryImage: string;
+  secondaryImageAlt: string;
   badge: StatItem;
   features: TextPoint[];
 }
@@ -123,9 +119,11 @@ export interface ServiceCard {
   image: string;
 }
 
-export interface ServicesData extends SplitTitle {
+export interface ServicesData {
   id: string;
   label: string;
+  titleTop: string;
+  titleAccent: string;
   description: string;
   cardButtonText: string;
   cardButtonUrl: string;
@@ -140,9 +138,12 @@ export interface ProjectCard {
   image: string;
 }
 
-export interface GalleryData extends SplitTitle {
+export interface GalleryData {
   id: string;
   label: string;
+  titleTop: string;
+  titleAccent: string;
+  titleBottom: string;
   description: string;
   stat: StatItem;
   previousLabel: string;
@@ -158,9 +159,11 @@ export interface TestimonialItem {
   image: string;
 }
 
-export interface TestimonialsData extends SplitTitle {
+export interface TestimonialsData {
   id: string;
   label: string;
+  titleTop: string;
+  titleAccent: string;
   description: string;
   stars: number;
   ratingLabel: string;
@@ -175,16 +178,20 @@ export interface FaqItem {
   answer: string;
 }
 
-export interface FaqData extends SplitTitle {
+export interface FaqData {
   id: string;
   label: string;
+  titleAccent: string;
+  titleBottom: string;
   description: string;
   items: FaqItem[];
 }
 
-export interface ContactData extends SplitTitle {
+export interface ContactData {
   id: string;
   label: string;
+  titleTop: string;
+  titleAccent: string;
   description: string;
   form: {
     title: string;

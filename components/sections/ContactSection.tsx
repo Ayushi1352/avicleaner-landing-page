@@ -17,7 +17,7 @@ export const ContactSection = ({ data: contact, form, company }: ContactProps) =
     <section id={contact.id} className="scroll-mt-[4.5rem] bg-[var(--color-bg-main)] py-[var(--section-gap)]">
       <div className="mx-auto grid max-w-7xl gap-8 px-4 sm:px-6 md:grid-cols-[0.85fr_1.15fr] lg:gap-16 lg:px-8">
         <div className="flex min-w-0 flex-col">
-          <SectionHeading label={contact.label} titleTop={contact.titleTop} titleAccent={contact.titleAccent} titleBottom={contact.titleBottom} description={contact.description} />
+          <SectionHeading label={contact.label} titleTop={contact.titleTop} titleAccent={contact.titleAccent} description={contact.description} />
 
           {/* from tablet up the three cards share the height left beside the form, so both columns start and end level */}
           <ul data-reveal className="mt-6 grid gap-3 md:flex-1 md:auto-rows-fr md:gap-4 lg:mt-8">

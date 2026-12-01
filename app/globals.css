@@ -21,7 +21,6 @@ html {
   --color-forest: #0e3b2c;
   --color-forest-deep: #082a20;
   --color-lime: #c8e86b;
-  --color-lime-soft: #e9f6c8;
 
   /* Text */
   --color-heading: #0f1f1a;
@@ -40,15 +39,11 @@ html {
 
   /* Overlays and shadows */
   --color-primary-70: rgba(42, 124, 53, 0.7);
-  --color-card-overlay: rgba(8, 42, 32, 0.88);
-  --color-card-overlay-end: rgba(8, 42, 32, 0);
   --color-shadow-card: rgba(14, 59, 44, 0.16);
   --color-shadow-menu: rgba(14, 59, 44, 0.35);
   --color-menu-backdrop: rgba(8, 42, 32, 0.5);
   --color-white-5: rgba(255, 255, 255, 0.05);
   --color-white-10: rgba(255, 255, 255, 0.1);
-  --color-white-15: rgba(255, 255, 255, 0.15);
-  --color-white-20: rgba(255, 255, 255, 0.2);
   --color-white-70: rgba(255, 255, 255, 0.7);
   --color-white-85: rgba(255, 255, 255, 0.85);
 }

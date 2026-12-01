@@ -184,10 +184,10 @@
               "titleTop": "Delivering Quality",
               "titleAccent": "Cleaning Services",
               "description": "At Avicleaner, we believe a clean space leads to a healthier, happier and more productive life. Our professional team is committed to high-quality cleaning for homes, offices, and commercial spaces with care and precision.",
-              "image": "/images/about-cleaner.webp",
-              "imageAlt": "Avicleaner cleaner smiling while wiping a table",
-              "secondImage": "/images/about-sofa.webp",
-              "secondImageAlt": "Sofa being vacuumed",
+              "primaryImage": "/images/about-cleaner.webp",
+              "primaryImageAlt": "Avicleaner cleaner smiling while wiping a table",
+              "secondaryImage": "/images/about-sofa.webp",
+              "secondaryImageAlt": "Sofa being vacuumed",
               "badge": {
                 "value": "30+",
                 "label": "Years of Experience"
