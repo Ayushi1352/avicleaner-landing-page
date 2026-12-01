@@ -46,7 +46,7 @@ export const HeroSection = ({ data: hero }: { data?: HeroData }) => {
             </span>
             <span>
               <span className="flex gap-0.5 text-[var(--color-primary)]" role="img" aria-label={clients.ratingLabel}>
-                {Array.from({ length: clients.stars }, (_, n) => (
+                {Array.from({ length: clients.rating }, (_, n) => (
                   <Icon key={n} name="FaStar" className="size-3" />
                 ))}
               </span>

@@ -91,7 +91,7 @@ export interface HeroData {
   clients: {
     value: string;
     label: string;
-    stars: number;
+    rating: number;
     ratingLabel: string;
     images: string[];
   };
@@ -165,7 +165,7 @@ export interface TestimonialsData {
   titleTop: string;
   titleAccent: string;
   description: string;
-  stars: number;
+  rating: number;
   ratingLabel: string;
   previousLabel: string;
   nextLabel: string;

@@ -164,7 +164,7 @@
               "clients": {
                 "value": "370+",
                 "label": "Happy clients",
-                "stars": 5,
+                "rating": 5,
                 "ratingLabel": "Rated 5 out of 5",
                 "images": [
                   "/images/client-priya.webp",
@@ -337,7 +337,7 @@
               "titleTop": "What Our Clients are Saying",
               "titleAccent": "About Us",
               "description": "Real feedback from real people. See why homeowners and businesses trust Avicleaner for their cleaning needs.",
-              "stars": 5,
+              "rating": 5,
               "ratingLabel": "Rated 5 out of 5",
               "previousLabel": "Previous testimonials",
               "nextLabel": "Next testimonials",

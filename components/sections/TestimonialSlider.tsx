@@ -38,7 +38,7 @@ export const TestimonialSlider = ({ data }: { data: TestimonialsData }) => {
       <div className="relative overflow-hidden rounded-[1.75rem] bg-[var(--color-forest)] p-6 sm:p-9">
         <Icon name="FaQuoteLeft" className="absolute right-6 top-6 size-14 text-[var(--color-white-10)] sm:size-20" />
         <p className="flex gap-1 text-[var(--color-lime)]" role="img" aria-label={data.ratingLabel}>
-          {Array.from({ length: data.stars }, (_, n) => (
+          {Array.from({ length: data.rating }, (_, n) => (
             <Icon key={n} name="FaStar" className="size-4" />
           ))}
         </p>
